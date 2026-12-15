@@ -30,6 +30,10 @@
 <img width="150px" src='docs/imgs/5.gif' />
 </div>
 
+## 推广
+
+60元，GPT Plus成品号，质保30天，已接码，Codex免验证，可用6.3Astra新模型: <https://www.16688.com.cn/shop/S278597>
+
 ## 在线访问
  
 Github Pages: [https://dy.typewords.cc/](https://dy.typewords.cc/)  
